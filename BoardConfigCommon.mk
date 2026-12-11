@@ -102,6 +102,19 @@ BOOT_KERNEL_MODULES := $(strip $(shell cat $(COMMON_PATH)/modules.load.recovery 
 SYSTEM_KERNEL_MODULES := $(strip $(shell cat $(COMMON_PATH)/modules.load.system_dlkm))
 
 TARGET_KERNEL_EXT_MODULES := \
+    qcom/soc \
+    qcom/standalone/eusb2 \
+    qcom/standalone/panel_regulator \
+    qcom/standalone/tmecom \
+    qcom/standalone/ice \
+    qcom/standalone/soc_usb \
+    qcom/standalone/drm_dp \
+    qcom/standalone/geni \
+    qcom/standalone/ufs \
+    qcom/standalone/dwc3 \
+    qcom/soc/sound_usb_qcom \
+    qcom/soc/usb_gadget_function \
+    qcom/opensource/pmic-haptics \
     qcom/opensource/mmrm-driver \
     qcom/opensource/mm-drivers/hw_fence \
     qcom/opensource/mm-drivers/msm_ext_display \
